@@ -1,0 +1,21 @@
+EHSS ANALYTICS PROJECT
+PYTHON AND SQL VALIDATION
+
+Dataset: EHSS Safety Incidents
+Total Records: 15
+
+Validation Results:
+
+Total Incidents: PASS
+High Severity: PASS
+Open Incidents: PASS
+Closed Incidents: PASS
+Lost-Time Days: PASS
+Near Misses: PASS
+Closure Rate: PASS
+Average Lost-Time Days: PASS
+
+Overall Result: SUCCESS
+
+All eight KPIs calculated independently
+using Python and SQL produced matching results.
