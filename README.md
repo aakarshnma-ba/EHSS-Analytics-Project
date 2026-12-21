@@ -207,7 +207,54 @@ The following KPIs were identified from the analysed dataset:
 | Near Misses | 4 |
 | Average Lost-Time Days per Incident | 2.20 |
 
-## 10. Key Business Insights
+## 10. EHSS Dashboard – Visualisation Gallery
+
+The project includes an interactive EHSS dashboard developed using Python and Streamlit. The dashboard provides management with a consolidated view of workplace safety performance across facilities and departments.
+
+Users can explore incident patterns, severity distribution, root causes and monthly trends through interactive visualisations and dashboard filters.
+
+### 10.1 Dashboard Overview
+
+The main dashboard provides a consolidated view of EHSS performance indicators, including total incidents, high-severity incidents, open incidents, lost-time days and near misses.
+
+![EHSS Dashboard Overview](reports/screenshots/01_dashboard_overview.png)
+
+### 10.2 Facility-Level Analysis
+
+Provides a comparative view of workplace safety incidents and lost-time impact across different facilities.
+
+![Facility Analysis](reports/screenshots/02_facility_analysis.png)
+
+### 10.3 Department-Level Analysis
+
+Highlights incident distribution and lost-time impact across departments, helping management identify operational areas requiring additional safety attention.
+
+![Department Analysis](reports/screenshots/03_department_analysis.png)
+
+### 10.4 Root Cause Analysis
+
+Provides visibility into recurring incident causes and their contribution to workplace safety risks.
+
+![Root Cause Analysis](reports/screenshots/04_root_cause_analysis.png)
+
+### 10.5 Monthly Incident Trends
+
+Enables management to monitor incident frequency and lost-time impact over the reporting period.
+
+![Monthly Trends](reports/screenshots/05_monthly_trends.png)
+
+### Dashboard Business Value
+
+The interactive dashboard helps management:
+
+- Monitor workplace safety performance.
+- Identify high-risk facilities and departments.
+- Understand recurring incident causes.
+- Track monthly safety trends.
+- Prioritise corrective and preventive actions.
+- Support evidence-based EHSS decision-making.
+
+## 11. Key Business Insights
 
 ### Facility-Level Insights
 - Singapore recorded the highest incident count.
@@ -230,7 +277,7 @@ The following KPIs were identified from the analysed dataset:
 - February recorded the highest lost-time impact.
 - March recorded the lowest lost-time impact.
 
-## 11. Business Recommendations
+## 12. Business Recommendations
 
 The analysis resulted in the following recommendations:
 
@@ -242,7 +289,7 @@ The analysis resulted in the following recommendations:
 6. Strengthen corrective and preventive action tracking.
 7. Introduce regular EHSS management performance reviews.
 
-## 12. Project Structure
+## 13. Project Structure
 
 ```text
 EHSS_Analytics_Project/
@@ -264,7 +311,7 @@ EHSS_Analytics_Project/
 └── README.md
 ```
 
-## 13. Business Value
+## 14. Business Value
 
 This project demonstrates how data analytics can support EHSS management by:
 
@@ -275,7 +322,7 @@ This project demonstrates how data analytics can support EHSS management by:
 - Helping prioritise preventive safety interventions.
 - Establishing a foundation for continuous safety improvement.
 
-## 14. Skills Demonstrated
+## 15. Skills Demonstrated
 
 - Python programming
 - SQL querying and data analysis
@@ -289,7 +336,7 @@ This project demonstrates how data analytics can support EHSS management by:
 - Business Recommendations
 - Analytical Problem Solving
 
-## 15. Project Outcome
+## 16. Project Outcome
 
 The project demonstrates an end-to-end approach to transforming workplace safety data into actionable business insights.
 
