@@ -101,7 +101,7 @@ title="Incidents by Severity",
 hole=0.4
 )
 
-st.plotly_chart(fig_severity, use_container_width=True)
+st.plotly_chart(fig_severity, width="stretch")
 #Facility incident chart
 st.markdown("### Incidents by Facility")
 
@@ -119,7 +119,7 @@ title="Facility-wise Incident Count",
 text="Incident_Count"
 )
 
-st.plotly_chart(fig_facility, use_container_width=True)
+st.plotly_chart(fig_facility, width="stretch")
 #Department lost-time chart
 st.markdown("### Lost-Time Days by Department")
 
@@ -137,13 +137,13 @@ title="Department-wise Lost-Time Days",
 text="Lost_Time_Days"
 )
 
-st.plotly_chart(fig_department, use_container_width=True)
+st.plotly_chart(fig_department, width="stretch")
 #Incident records
 st.markdown("### Incident Details")
 
 st.dataframe(
 filtered_df,
-use_container_width=True,
+width="stretch",
 hide_index=True
 )
 
