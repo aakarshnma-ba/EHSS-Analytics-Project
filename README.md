@@ -49,7 +49,148 @@ The project follows an end-to-end data analytics lifecycle.
 11. Management reporting and business recommendations.
 12. Portfolio documentation and GitHub publication.
 
-## 5. Key Performance Indicators
+
+## 5. Dataset Description
+
+The EHSS Analytics Project uses a structured workplace safety incident dataset representing safety events across multiple facilities and departments.
+
+The dataset supports the analysis of incident frequency, severity, root causes, lost-time impact and incident closure status.
+
+### Dataset Overview
+
+| Attribute | Description |
+|---|---|
+| Domain | Environmental Health and Safety (EHSS) |
+| Data Type | Structured incident records |
+| Reporting Period | Five-month reporting period |
+| Number of Incidents | 15 |
+| Facilities Covered | Singapore, Thailand, Malaysia, India and Vietnam |
+| Analysis Level | Facility, Department, Severity, Root Cause and Monthly Trends |
+
+### Key Data Attributes
+
+The analysis considers the following business dimensions:
+
+- **Facility:** Location where the incident occurred.
+- **Department:** Business function associated with the incident.
+- **Incident Date:** Date on which the incident was recorded.
+- **Severity:** Classification of incident severity.
+- **Root Cause:** Identified or recorded cause of the incident.
+- **Lost-Time Days:** Number of working days lost due to an incident.
+- **Incident Status:** Whether an incident is open or closed.
+- **Near Miss:** Safety event recorded without an actual injury or loss.
+
+The dataset is used to demonstrate how structured safety information can be transformed into meaningful operational and management insights.
+
+## 6. Data Cleaning and Quality Assessment
+
+Data quality is an important component of the EHSS analytics lifecycle. Before performing exploratory analysis and KPI calculations, the dataset was assessed to improve consistency, reliability and analytical accuracy.
+
+The following data quality activities were included:
+
+### Data Quality Activities
+
+1. **Missing Value Assessment:** Identifying missing or incomplete values in relevant fields.
+2. **Duplicate Record Validation:** Checking for duplicate incident records.
+3. **Data Type Validation:** Ensuring date, numerical and categorical fields use appropriate data types.
+4. **Data Standardisation:** Reviewing categorical values such as facility, department, severity and incident status for consistency.
+5. **Data Validation:** Checking numerical values and business attributes for logical consistency.
+6. **Data Quality Assessment:** Evaluating the dataset's suitability for reporting, analysis and KPI development.
+
+### Expected Outcome
+
+These activities establish a more consistent dataset for incident analysis, management reporting and safety performance monitoring.
+
+## 7. KPI Calculation Methodology
+
+Key Performance Indicators (KPIs) were developed to evaluate workplace safety performance and provide management with measurable indicators.
+
+The following calculation methodologies were used:
+
+| KPI | Calculation Method |
+|---|---|
+| Total Incidents | Count of incident records |
+| Total Lost-Time Days | Sum of lost-time days |
+| Incident Closure Rate | (Closed Incidents / Total Incidents) × 100 |
+| Average Lost-Time Days | Total Lost-Time Days / Total Incidents |
+| High-Severity Incidents | Count of incidents classified as High severity |
+| Moderate-Severity Incidents | Count of incidents classified as Moderate severity |
+| Low-Severity Incidents | Count of incidents classified as Low severity |
+| Near Misses | Count of records classified as near misses |
+
+### KPI Interpretation
+
+- **Incident Frequency:** Helps management understand the volume of recorded safety incidents.
+- **Lost-Time Days:** Indicates the operational impact of workplace incidents.
+- **Incident Closure Rate:** Measures the proportion of recorded incidents marked as closed.
+- **Severity Distribution:** Helps identify the proportion of incidents across different severity classifications.
+- **Near Miss Reporting:** Supports proactive identification of potential workplace hazards.
+
+These KPIs provide a foundation for monitoring EHSS performance, identifying risk areas and supporting corrective and preventive actions.
+
+*Note: Near misses should be treated as a separate classification or subset according to the dataset's business rules. They should not automatically be added to the total incident count.*
+
+## 8. How to Run the Project
+
+Follow the instructions below to set up and execute the EHSS Analytics Project locally.
+
+### Prerequisites
+
+Ensure the following tools are installed:
+
+- Python 3.x
+- Visual Studio Code
+- Git
+- Required Python libraries
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/aakarshnma-ba/EHSS-Analytics-Project.git
+```
+
+### Step 2: Navigate to the Project Directory
+
+```bash
+cd EHSS-Analytics-Project
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+### Step 4: Activate the Virtual Environment (Windows)
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+### Step 5: Install Project Dependencies
+
+If a requirements.txt file is available in the project root:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 6: Launch the Analytics Dashboard
+
+If the application is developed using Streamlit, execute:
+
+```bash
+streamlit run app.py
+```
+
+The application will open in a browser, allowing users to interact with the EHSS analytics dashboard.
+
+### Step 7: Explore the Analysis
+
+Users can explore the available incident analysis, performance indicators, visualisations and management insights through the application.
+
+**Note:** Ensure that the required project datasets and dependencies are available before launching the application.
+## 9. Key Performance Indicators
 
 The following KPIs were identified from the analysed dataset:
 
@@ -66,7 +207,7 @@ The following KPIs were identified from the analysed dataset:
 | Near Misses | 4 |
 | Average Lost-Time Days per Incident | 2.20 |
 
-## 6. Key Business Insights
+## 10. Key Business Insights
 
 ### Facility-Level Insights
 - Singapore recorded the highest incident count.
@@ -89,7 +230,7 @@ The following KPIs were identified from the analysed dataset:
 - February recorded the highest lost-time impact.
 - March recorded the lowest lost-time impact.
 
-## 7. Business Recommendations
+## 11. Business Recommendations
 
 The analysis resulted in the following recommendations:
 
@@ -101,7 +242,7 @@ The analysis resulted in the following recommendations:
 6. Strengthen corrective and preventive action tracking.
 7. Introduce regular EHSS management performance reviews.
 
-## 8. Project Structure
+## 12. Project Structure
 
 ```text
 EHSS_Analytics_Project/
@@ -123,7 +264,7 @@ EHSS_Analytics_Project/
 └── README.md
 ```
 
-## 9. Business Value
+## 13. Business Value
 
 This project demonstrates how data analytics can support EHSS management by:
 
@@ -134,7 +275,7 @@ This project demonstrates how data analytics can support EHSS management by:
 - Helping prioritise preventive safety interventions.
 - Establishing a foundation for continuous safety improvement.
 
-## 10. Skills Demonstrated
+## 14. Skills Demonstrated
 
 - Python programming
 - SQL querying and data analysis
@@ -148,7 +289,7 @@ This project demonstrates how data analytics can support EHSS management by:
 - Business Recommendations
 - Analytical Problem Solving
 
-## 11. Project Outcome
+## 15. Project Outcome
 
 The project demonstrates an end-to-end approach to transforming workplace safety data into actionable business insights.
 
