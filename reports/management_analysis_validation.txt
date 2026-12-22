@@ -1,0 +1,58 @@
+
+=======================================================
+MANAGEMENT ANALYSIS - QUERY 1
+=======================================================
+['Facility', 'Total_Incidents', 'Total_Lost_Time_Days']
+('Vietnam', 223, 724)
+('Malaysia', 200, 424)
+('India', 198, 564)
+('Thailand', 195, 536)
+('Singapore', 184, 447)
+
+=======================================================
+MANAGEMENT ANALYSIS - QUERY 2
+=======================================================
+['Department', 'Total_Incidents', 'Total_Lost_Time_Days']
+('Production', 418, 1180)
+('Warehouse', 351, 933)
+('Maintenance', 231, 582)
+
+=======================================================
+MANAGEMENT ANALYSIS - QUERY 3
+=======================================================
+['Severity', 'Incident_Count']
+('Low', 502)
+('Moderate', 340)
+('High', 158)
+
+=======================================================
+MANAGEMENT ANALYSIS - QUERY 4
+=======================================================
+['Root_Cause', 'Incident_Count', 'Total_Lost_Time_Days']
+('Wet Floor', 301, 872)
+('Chemical Handling', 158, 391)
+('Electrical Fault', 131, 382)
+('Manual Handling', 113, 275)
+('Incorrect Lifting', 113, 377)
+('Unsafe Equipment', 95, 210)
+('Poor Maintenance', 88, 187)
+('Not Reported', 1, 1)
+
+=======================================================
+MANAGEMENT ANALYSIS - QUERY 5
+=======================================================
+['Incident_Month', 'Total_Incidents', 'Total_Lost_Time_Days']
+('2026-01', 88, 206)
+('2026-02', 70, 190)
+('2026-03', 96, 250)
+('2026-04', 71, 191)
+('2026-05', 94, 275)
+('2026-06', 89, 243)
+('2026-07', 91, 201)
+('2026-08', 94, 323)
+('2026-09', 80, 189)
+('2026-10', 77, 205)
+('2026-11', 70, 180)
+('2026-12', 80, 242)
+
+Management analysis completed successfully!
