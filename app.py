@@ -16,12 +16,12 @@ st.subheader("Environment, Health, Safety & Sustainability Dashboard")
 st.write(
 "Interactive overview of workplace safety incidents."
 )
-#Load cleaned data
+#Load expanded data (1000 records)
 project_dir = Path(__file__).resolve().parent
 
 data_file = (
     project_dir / "data" / "processed"
-/ "ehss_safety_incidents_cleaned.csv"
+    / "ehss_safety_incidents_expanded.csv"
 )
 
 df = pd.read_csv(data_file)
