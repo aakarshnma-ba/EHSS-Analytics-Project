@@ -1,0 +1,38 @@
+
+--- EHSS KPI 1 ---
+['Total_Incidents']
+(1000,)
+
+--- EHSS KPI 2 ---
+['High_Severity_Incidents']
+(158,)
+
+--- EHSS KPI 3 ---
+['Open_Incidents']
+(228,)
+
+--- EHSS KPI 4 ---
+['Closed_Incidents']
+(772,)
+
+--- EHSS KPI 5 ---
+['Total_Lost_Time_Days']
+(2695,)
+
+--- EHSS KPI 6 ---
+['Total_Near_Misses']
+(110,)
+
+--- EHSS KPI 7 ---
+['Total_Incidents', 'Closed_Incidents', 'Closure_Rate_Percentage']
+(1000, 772, 77.2)
+
+--- EHSS KPI 8 ---
+['Average_Lost_Time_Days']
+(2.69,)
+
+--- EHSS KPI 9 ---
+['Total_Incidents', 'High_Severity_Incidents', 'Open_Incidents', 'Closed_Incidents', 'Total_Lost_Time_Days', 'Total_Near_Misses', 'Closure_Rate_Percentage', 'Average_Lost_Time_Days']
+(1000, 158, 228, 772, 2695, 110, 77.2, 2.69)
+
+All EHSS KPI queries executed successfully!
