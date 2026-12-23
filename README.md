@@ -192,20 +192,21 @@ Users can explore the available incident analysis, performance indicators, visua
 **Note:** Ensure that the required project datasets and dependencies are available before launching the application.
 ## 9. Key Performance Indicators
 
-The following KPIs were identified from the analysed dataset:
+The following KPIs were identified from the analysed dataset
+containing 1,000 workplace safety incident records:
 
 | KPI | Result |
 |---|---:|
-| Total Incidents | 15 |
-| Total Lost-Time Days | 33 |
-| High-Severity Incidents | 4 |
-| Moderate-Severity Incidents | 6 |
-| Low-Severity Incidents | 5 |
-| Open Incidents | 4 |
-| Closed Incidents | 11 |
-| Incident Closure Rate | 73.33% |
-| Near Misses | 4 |
-| Average Lost-Time Days per Incident | 2.20 |
+| Total Incidents | 1,000 |
+| Total Lost-Time Days | 2,695 |
+| High-Severity Incidents | 158 |
+| Moderate-Severity Incidents | 339 |
+| Low-Severity Incidents | 503 |
+| Open Incidents | 228 |
+| Closed Incidents | 772 |
+| Incident Closure Rate | 77.2% |
+| Near Misses | 110 |
+| Average Lost-Time Days per Incident | 2.70 |
 
 ## 10. EHSS Dashboard – Visualisation Gallery
 
